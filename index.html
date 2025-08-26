@@ -1,0 +1,168 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta http-equiv="X-UA-Compatible" content="IE=edge" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <link rel="stylesheet" href="assets/css/style.css" />
+    <link
+      rel="Tab icon"
+      href="assets/images/logocs.png"
+      type="image/png"
+    />
+    <link
+      href="https://fonts.googleapis.com/icon?family=Material+Icons+Outlined"
+      rel="stylesheet"
+    />
+    <script src="assets/js/main.js"></script>
+    <script src="assets/js/chat.js"></script>
+
+    <title>Pondok Pesantren Al-Islah Magersari</title>
+  </head>
+  <body>
+    <!-- Navbar -->
+    <nav>
+      <div class="logo-container">
+        <img src="assets/images/allogo.png" alt="Logo Al-Islah" class="nav-logo">
+        <span class="logo-text">
+      </div>
+      
+      <ul id="myDIV">
+        <li><a href="#" class="active">Home</a></li>
+        <li><a href="#">Program</a></li>
+        <li><a href="#">Berita</a></li>
+        <li><a href="#">Contact</a></li>
+        <li><a href="#" class="login">Daftar PSB</a></li>
+      </ul>
+
+      <label id="icon" onclick="myFunction()">
+        <i class="material-icons-outlined">menu</i>
+      </label>
+    </nav>
+
+    <!-- homepage title and banner-->
+    <section class="homepage">
+      <div class="hero-content">
+        <div class="arabic-text">السلام عليكم ورحمة الله وبركاته</div>
+        <div class="welcome-text">Selamat Datang di Website Resmi</div>
+        <h1 class="title">Pondok Pesantren<br>Al-Islah Magersari</h1>
+        <div class="subtitle"></div>
+      </div>
+    </section>
+
+    <!-- Popup chat window -->
+
+    <!-- chat open -->
+    <div class="chat-bar-open" id="chat-open">
+      <button
+        id="chat-open-button"
+        type="button"
+        class="collapsible close"
+        onclick="chatOpen()"
+      >
+        <img src="assets/images/logocs.png" />
+      </button>
+    </div>
+
+    <!-- chat close -->
+    <div class="chat-bar-close" id="chat-close">
+      <button
+        id="chat-close-button"
+        type="button"
+        class="collapsible close"
+        onclick="chatClose()"
+      >
+        <i class="material-icons-outlined"> close </i>
+      </button>
+    </div>
+
+    <!-- chat-window 1 -->
+    <div class="chat-window" id="chat-window1">
+      <div class="hi-there">
+        <p class="p1">Assalamu'alaikum!</p>
+        <br />
+        <p class="p2">Silakan tanya seputar pesantren.<br />Ada yang bisa kami bantu?</p>
+      </div>
+      <div class="start-conversation">
+        <h1>Memulai Percakapan</h1>
+        <br />
+        <p>Tim kami biasanya membalas dalam beberapa menit.</p>
+        <button
+          class="new-conversation"
+          type="button"
+          onclick="openConversation()"
+        >
+          <span>Obrolan Baru</span
+          ><i class="material-icons-outlined"> send </i>
+        </button>
+      </div>
+    </div>
+
+    <!-- chat chat-window 2 -->
+    <div class="chat-window2" id="chat-window2">
+      <div class="chat-header">
+        <div class="bot-avatar">
+          <img src="assets/images/profilbot.png" alt="SantriBot">
+        </div>
+        <div class="bot-info">
+          <h3>SantriBot</h3>
+          <p>Silakan tanya seputar pesantren.</p>
+        </div>
+        <button class="close-chat" onclick="chatClose()">✕</button>
+      </div>
+      <div class="message-box" id="messageBox">
+        <div class="bot-message">
+          <div class="bot-avatar-small">
+            <img src="assets/images/profilbot.png" alt="Bot">
+          </div>
+          <div class="message-content">
+            <p>Wa'alaikumussalam warahmatullahi wabarakatuh</p>
+            <p>Ada yang bisa saya bantu tentang Pondok Pesantren Al-Islah?</p>
+          </div>
+        </div>
+      </div>
+      <div class="input-box">
+        <input
+          class="inputText"
+          type="text"
+          id="textInput"
+          placeholder="Ketik pesan..."
+        />
+        <button
+          type="submit"
+          class="send-message"
+          id="send"
+          onclick="userResponse()"
+        >
+          <i class="material-icons-outlined">send</i>
+        </button>
+      </div>
+    </div>
+
+    <!-- Bottom Navigation for Mobile -->
+    <div class="bottom-nav">
+      <div class="bottom-nav-container">
+        <a href="#" class="nav-item active">
+          <i class="material-icons-outlined">home</i>
+          <span>Home</span>
+        </a>
+        <a href="#" class="nav-item">
+          <i class="material-icons-outlined">school</i>
+          <span>Program</span>
+        </a>
+        <a href="#" class="nav-item">
+          <i class="material-icons-outlined">article</i>
+          <span>Berita</span>
+        </a>
+        <a href="#" class="nav-item">
+          <i class="material-icons-outlined">person</i>
+          <span>Daftar</span>
+        </a>
+        <a href="#" class="nav-item">
+          <i class="material-icons-outlined">chat</i>
+          <span>Chat</span>
+        </a>
+      </div>
+    </div>
+  </body>
+</html>
